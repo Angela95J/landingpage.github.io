@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa Interactivo - InmobilSearch Tech</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .feature-page-header { background: linear-gradient(135deg, rgba(6, 182, 212, 0.1) 0%, rgba(255, 255, 255, 1) 100%); padding: 100px 0 60px; text-align: center; }
+        .feature-page-icon { width: 70px; height: 70px; background: linear-gradient(135deg, #06b6d4 0%, #0284c7 100%); border-radius: 18px; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 1.75rem; color: white; box-shadow: 0 10px 40px rgba(6, 182, 212, 0.3); }
+        .feature-page-title { font-family: 'Space Grotesk', sans-serif; font-size: 2rem; font-weight: 700; color: #111827; margin-bottom: 0.5rem; }
+        .feature-page-subtitle { font-size: 1rem; color: #6b7280; max-width: 700px; margin: 0 auto; }
+        .content-section { padding: 50px 0; }
+        .benefit-card { background: white; border: 1px solid rgba(6, 182, 212, 0.2); border-radius: 15px; padding: 2rem; height: 100%; transition: all 0.3s ease; }
+        .benefit-card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(6, 182, 212, 0.2); border-color: #06b6d4; }
+        .benefit-icon { width: 60px; height: 60px; background: linear-gradient(135deg, #06b6d4 0%, #0284c7 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.75rem; color: white; margin-bottom: 1rem; }
+        .screenshot-container { border-radius: 20px; overflow: hidden; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15); margin: 2rem 0; position: relative; }
+        .screenshot-container img { width: 100%; height: auto; display: block; }
+
+        .video-container { position: relative; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); background: #000; max-width: 250px; margin: 0 auto; }
+        .video-container video { width: 100%; height: auto; display: block; }
+        .content-text { padding-right: 2rem; }
+
+        .gallery-section { background: #f9fafb; padding: 30px 0; margin-top: 30px; }
+        .gallery-grid { display: flex; gap: 12px; margin-top: 20px; justify-content: center; flex-wrap: wrap; }
+        .gallery-item { position: relative; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); transition: all 0.3s ease; width: 200px; height: 200px; background: white; cursor: pointer; }
+        .gallery-item:hover { transform: scale(1.05); box-shadow: 0 5px 15px rgba(6, 182, 212, 0.2); z-index: 1; }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .gallery-section h2 { font-size: 1.5rem; }
+        .gallery-section p { font-size: 0.9rem; }
+
+        .lightbox { display: none; position: fixed; z-index: 9999; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.9); align-items: center; justify-content: center; padding: 20px; }
+        .lightbox.active { display: flex; }
+        .lightbox-content { max-width: 80%; max-height: 80vh; position: relative; display: flex; align-items: center; justify-content: center; }
+        .lightbox-content img { max-width: 100%; max-height: 80vh; width: auto; height: auto; object-fit: contain; border-radius: 10px; }
+        .lightbox-close { position: fixed; top: 20px; right: 30px; color: white; font-size: 40px; font-weight: bold; cursor: pointer; z-index: 10001; }
+        .lightbox-close:hover { color: #06b6d4; }
+
+        .cta-box { background: linear-gradient(135deg, #06b6d4 0%, #0284c7 100%); border-radius: 20px; padding: 3rem; text-align: center; color: white; margin: 60px 0; }
+        .cta-box h2 { font-family: 'Space Grotesk', sans-serif; font-size: 2rem; margin-bottom: 1rem; }
+        .cta-box .btn { background: white; color: #06b6d4; padding: 1rem 2.5rem; border-radius: 10px; font-weight: 600; border: none; transition: all 0.3s ease; }
+        .cta-box .btn:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(255, 255, 255, 0.3); }
+
+        @media (max-width: 768px) {
+            .content-text { padding-right: 0; margin-bottom: 2rem; }
+            .video-container { min-height: 250px; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top scrolled">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html"><i class="fas fa-building-circle-check me-2"></i><span class="brand-name">InmobilSearch</span><span class="brand-tech">Tech</span></a>
+            <div class="collapse navbar-collapse" id="navbarNav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="../index.html#features">Volver al Inicio</a></li></ul></div>
+        </div>
+    </nav>
+    <section class="feature-page-header">
+        <div class="container">
+            <div class="feature-page-icon"><i class="fas fa-map-location-dot"></i></div>
+            <h1 class="feature-page-title">Mapa Interactivo</h1>
+            <p class="feature-page-subtitle">Encuentra tu propiedad ideal con búsqueda geolocalizada y filtros avanzados en tiempo real</p>
+        </div>
+    </section>
+    <section class="content-section">
+        <div class="container">
+            <!-- Texto y Video lado a lado -->
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6">
+                    <div class="content-text">
+                        <h2 class="mb-4">Búsqueda Inteligente por Ubicación</h2>
+                        <p class="lead mb-4">
+                            Nuestro mapa interactivo te permite explorar propiedades visualmente, filtrar por zona,
+                            precio, características y ver toda la información relevante de cada inmueble.
+                        </p>
+                        <p>
+                            Encuentra tu hogar ideal usando nuestro sistema de geolocalización avanzado. Descubre propiedades
+                            cerca de tu trabajo, escuelas o cualquier punto de interés importante para ti.
+                        </p>
+                        <ul class="mt-3">
+                            <li><i class="fas fa-check text-success me-2"></i>Búsqueda por ubicación en tiempo real</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Filtros avanzados personalizables</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Capas de información de servicios</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Cálculo de rutas y distancias</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="video-container">
+                        <video autoplay muted loop playsinline>
+                            <source src="../assets/videos/mapa-tours.mp4" type="video/mp4">
+                            <img src="../assets/images/gps.jpg" alt="Mapa Interactivo InmobilSearch">
+                        </video>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mb-5">
+                <div class="col-12 text-center mb-5">
+                    <h2>Funcionalidades Destacadas</h2>
+                    <p class="text-muted">Herramientas poderosas para encontrar tu Inmueble ideal para Alquilar</p>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4"><div class="benefit-card"><div class="benefit-icon"><i class="fas fa-location-dot"></i></div><h4>Geolocalización</h4><p>Encuentra propiedades cerca de tu ubicación actual o busca en zonas específicas</p></div></div>
+                <div class="col-lg-4 col-md-6 mb-4"><div class="benefit-card"><div class="benefit-icon"><i class="fas fa-filter"></i></div><h4>Filtros Avanzados</h4><p>Filtra por precio, habitaciones, servicios, tipo de propiedad y más</p></div></div>
+                <div class="col-lg-4 col-md-6 mb-4"><div class="benefit-card"><div class="benefit-icon"><i class="fas fa-layer-group"></i></div><h4>Capas de Información</h4><p>Ve escuelas, transporte, comercios y servicios cercanos a cada propiedad</p></div></div>
+                <div class="col-lg-4 col-md-6 mb-4"><div class="benefit-card"><div class="benefit-icon"><i class="fas fa-chart-line"></i></div><h4>Precios de Zona</h4><p>Analiza tendencias de precios y estadísticas del mercado por área</p></div></div>
+                <div class="col-lg-4 col-md-6 mb-4"><div class="benefit-card"><div class="benefit-icon"><i class="fas fa-bookmark"></i></div><h4>Guardar Búsquedas</h4><p>Marca tus propiedades favoritas y recibe alertas de nuevas opciones</p></div></div>
+                <div class="col-lg-4 col-md-6 mb-4"><div class="benefit-card"><div class="benefit-icon"><i class="fas fa-route"></i></div><h4>Rutas y Distancias</h4><p>Calcula distancias y tiempos de traslado a puntos de interés</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería de Imágenes -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h2 class="mb-3">Galería del Mapa Interactivo</h2>
+                    <p class="text-muted mb-4">Explora la interfaz de búsqueda geolocalizada</p>
+                </div>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openLightbox('../assets/images/gps.jpg')">
+                    <img src="../assets/images/gps.jpg" alt="Mapa Interactivo 1">
+                </div>
+                <div class="gallery-item" onclick="openLightbox('../assets/images/mapa3.jpg')">
+                    <img src="../assets/images/mapa3.jpg" alt="Mapa Interactivo 2">
+                </div>
+                <div class="gallery-item" onclick="openLightbox('../assets/images/mapas2.jpg')">
+                    <img src="../assets/images/mapas2.jpg" alt="Mapa Interactivo 3">
+                </div>
+                <div class="gallery-item" onclick="openLightbox('../assets/images/filtros.jpg')">
+                    <img src="../assets/images/filtros.jpg" alt="Mapa Interactivo 4">
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <div class="lightbox-content" onclick="event.stopPropagation()">
+            <img id="lightbox-img" src="" alt="Imagen ampliada">
+        </div>
+    </div>
+
+    <!-- CTA -->
+    <section class="content-section">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Explora el Mapa</h2>
+                <p class="mb-4">Descubre propiedades en tu zona ideal</p>
+                <a href="./precios.html" class="btn btn-lg">
+                    <i class="fas fa-map-marked-alt me-2"></i>
+                    Ver Mapa Ahora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Lightbox JS -->
+    <script>
+        function openLightbox(imgSrc) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            lightboxImg.src = imgSrc;
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Cerrar con tecla ESC
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeLightbox();
+            }
+        });
+    </script>
+</body>
+</html>

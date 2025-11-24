@@ -1,0 +1,1285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="InmobilSearch - Revolucionando el alquiler de inmuebles con Blockchain, IA y tecnología 3D">
+    <title>InmobilSearch Tech - Alquiler Inmobiliario del Futuro</title>
+
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-building-circle-check me-2"></i>
+                <span class="brand-name">InmobilSearch</span>
+                <span class="brand-tech">Tech</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Características</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Quiénes Somos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#howItWorks">Cómo Funciona</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#technology">Tecnología</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contacto</a>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <!-- Background Animation -->
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div id="particles-js"></div>
+        </div>
+
+        <div class="container hero-content">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="hero-badge mb-3">
+                        <i class="fas fa-rocket me-2"></i>
+                        Revolucionando el Mercado Inmobiliario
+                    </div>
+
+                    <h1 class="hero-title mb-4">
+                        El Futuro del
+                        <span class="gradient-text">Alquiler</span>
+                        <br>
+                        con <span class="gradient-text">Blockchain</span>
+                    </h1>
+
+                    <p class="hero-description mb-4">
+                        Descubre una nueva alternativa que relaciona a propietarios e clientes que buscan seguridad en el alquiler de inmobiliarios, con contrattos transparentes aplicando tecnología blockchain, inteligencia artificial, mapa interactivo y asistencia con IA para consultas de inmobiliarios. Todo en una sola aplicación.
+                    </p>
+
+                    <div class="hero-features mb-4">
+                        <div class="feature-item">
+                            <i class="fas fa-shield-halved"></i>
+                            <span>Seguro con Blockchain</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-cube"></i>
+                            <span>Visualización 3D</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-brain"></i>
+                            <span>Asistente IA</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-cta">
+                        <button class="btn btn-primary-large me-3">
+                            <i class="fas fa-play-circle me-2"></i>
+                            Ver Demo
+                        </button>
+                        <button class="btn btn-outline-large">
+                            <i class="fas fa-info-circle me-2"></i>
+                            Más Información
+                        </button>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="hero-image-container">
+                        <div class="floating-card card-1">
+                            <i class="fas fa-file-contract"></i>
+                            <div>
+                                <h6>Contrato Inteligente</h6>
+                                <p>Seguro y Transparente</p>
+                            </div>
+                        </div>
+
+                        <div class="floating-card card-2">
+                            <i class="fas fa-map-location-dot"></i>
+                            <div>
+                                <h6>Mapa Interactivo</h6>
+                                <p>Ubicación en Tiempo Real</p>
+                            </div>
+                        </div>
+
+                        <div class="floating-card card-3">
+                            <i class="fas fa-vr-cardboard"></i>
+                            <div>
+                                <h6>Vista 3D</h6>
+                                <p>Recorre Virtualmente</p>
+                            </div>
+                        </div>
+
+                        <!-- Main Hero Image/Illustration -->
+                        <div class="hero-main-visual">
+                            <img src="assets/images/login.jpg" alt="InmobilSearch App" class="hero-app-image">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Desliza para explorar</p>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section py-5">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="section-badge mb-3" data-aos="fade-up">
+                        <i class="fas fa-star me-2"></i>
+                        Características Innovadoras
+                    </div>
+                    <h2 class="section-title mb-4" data-aos="fade-up" data-aos-delay="100">
+                        Todo lo que Necesitas en una
+                        <span class="gradient-text">Plataforma</span>
+                    </h2>
+                    <p class="section-description" data-aos="fade-up" data-aos-delay="200">
+                        InmobilSearch combina las últimas tecnologías para ofrecerte una experiencia única
+                        en el alquiler de propiedades inmobiliarias.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="row g-4">
+                <!-- Feature 1: Contratos Inteligentes -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-card tilt-effect">
+                        <div class="feature-image">
+                            <img src="assets/images/contratosinteligentes.jpg" alt="Visualización 3D">
+                        </div>
+                        <div class="feature-icon-wrapper">
+                            <div class="feature-icon blockchain-icon">
+                                <i class="fas fa-file-contract"></i>
+                            </div>
+                            <div class="icon-bg"></div>
+                        </div>
+                        <h3 class="feature-title">Contratos Inteligentes</h3>
+                        <p class="feature-description">
+                            Utiliza blockchain para garantizar contratos seguros, transparentes e inmutables.
+                            Pagos automatizados y sin intermediarios.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check"></i> Transacciones seguras</li>
+                            <li><i class="fas fa-check"></i> Pagos automatizados</li>
+                            <li><i class="fas fa-check"></i> Registro inmutable</li>
+                        </ul>
+                        <a href="./pages/contratos-inteligentes.html" class="feature-link">
+                            Saber más <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Feature 2: Visualización 3D -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-card tilt-effect">
+                        <div class="feature-image">
+                            <img src="assets/images/imagen 3D.jpg" alt="Visualización 3D">
+                        </div>
+                        <div class="feature-icon-wrapper">
+                            <div class="feature-icon vr-icon">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <div class="icon-bg"></div>
+                        </div>
+                        <h3 class="feature-title">Visualización 3D para Clientes</h3>
+                        <p class="feature-description">
+                            Recorre las propiedades de forma virtual con nuestra tecnología 3D inmersiva.
+                            Explora cada rincón sin salir de casa.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check"></i> Recorridos virtuales</li>
+                            <li><i class="fas fa-check"></i> Vista 360 grados</li>
+                            <li><i class="fas fa-check"></i> Detalles realistas</li>
+                        </ul>
+                        <a href="./pages/visualizacion-3d.html" class="feature-link">
+                            Saber más <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Feature 3: Mapa Interactivo -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-card tilt-effect">
+                        <div class="feature-image">
+                            <img src="assets/images/gps.jpg" alt="Mapa Interactivo">
+                        </div>
+                        <div class="feature-icon-wrapper">
+                            <div class="feature-icon map-icon">
+                                <i class="fas fa-map-location-dot"></i>
+                            </div>
+                            <div class="icon-bg"></div>
+                        </div>
+                        <h3 class="feature-title">Mapa Interactivo para Clientes</h3>
+                        <p class="feature-description">
+                            Encuentra propiedades según tu ubicación preferida con nuestro mapa interactivo
+                            en tiempo real con filtros avanzados.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check"></i> Búsqueda por zona</li>
+                            <li><i class="fas fa-check"></i> Filtros inteligentes</li>
+                            <li><i class="fas fa-check"></i> Datos en tiempo real</li>
+                        </ul>
+                        <a href="./pages/mapa-interactivo.html" class="feature-link">
+                            Saber más <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Feature 4: Dashboard para Propietarios -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-card tilt-effect">
+                        <div class="feature-image">
+                            <img src="assets/images/dashboard propietario.jpg" alt="Dashboard Para Propietarios de Inmuebles">
+                        </div>
+                        <div class="feature-icon-wrapper">
+                            <div class="feature-icon dashboard-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="icon-bg"></div>
+                        </div>
+                        <h3 class="feature-title">Dashboard Para Propietarios de Inmuebles
+
+                        </h3>
+                        <p class="feature-description">
+                            Panel de control completo para visualizar la gestión de tus propiedades, pagos, contratos
+                            y estadísticas en un solo lugar.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check"></i> Gestión centralizada</li>
+                            <li><i class="fas fa-check"></i> Análisis y reportes</li>
+                            <li><i class="fas fa-check"></i> Control de pagos</li>
+                        </ul>
+                        <a href="./pages/dashboard-propietario.html" class="feature-link">
+                            Saber más <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Feature 5: Asistente IA -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-card tilt-effect featured-card">
+                        <div class="feature-badge">
+                            <i class="fas fa-crown me-1"></i> Popular
+                        </div>
+                        <div class="feature-image">
+                            <img src="assets/images/asistente IA.jpg" alt="Asistente IA">
+                        </div>
+                        <div class="feature-icon-wrapper">
+                            <div class="feature-icon ai-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <div class="icon-bg"></div>
+                        </div>
+                        <h3 class="feature-title">Asistente IA</h3>
+                        <p class="feature-description">
+                            Inteligencia artificial con N8N y Machine Learning que te asiste en cada
+                            decisión, analiza tendencias y responde tus consultas.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check"></i> Recomendaciones personalizadas</li>
+                            <li><i class="fas fa-check"></i> Análisis predictivo</li>
+                            <li><i class="fas fa-check"></i> Soporte 24/7</li>
+                        </ul>
+                        <a href="./pages/asistente-ia.html" class="feature-link">
+                            Saber más <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Feature 6: Visualización UI/UX -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-card tilt-effect">
+                        <div class="feature-image">
+                            <img src="assets/images/dashboradcliente.jpg" alt="Visualización UI/UX">
+                        </div>
+                        <div class="feature-icon-wrapper">
+                            <div class="feature-icon uiux-icon">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <div class="icon-bg"></div>
+                        </div>
+                        <h3 class="feature-title">Visualización UI/UX</h3>
+                        <p class="feature-description">
+                            Diseño intuitivo y atractivo que facilita la búsqueda y exploración de propiedades
+                            con una experiencia de usuario excepcional.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check"></i> Interfaz intuitiva</li>
+                            <li><i class="fas fa-check"></i> Diseño responsivo</li>
+                            <li><i class="fas fa-check"></i> Navegación fluida</li>
+                        </ul>
+                        <a href="./pages/visualizacion-uiux.html" class="feature-link">
+                            Saber más <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Call to Action -->
+            <div class="row mt-5">
+                <div class="col-lg-8 mx-auto text-center" data-aos="fade-up">
+                    <div class="features-cta">
+                        <h3 class="mb-3">¿Listo para empezar?</h3>
+                        <p class="mb-4">Únete y se parte de nuestros Usuarios usuarios que ya están transformando el mercado inmobiliario</p>
+                        <a href="./pages/precios.html" class="btn btn-primary-large me-3">
+                            <i class="fas fa-rocket me-2"></i>
+                            Comenzar Ahora
+                        </a>
+                        <a href="https://wa.me/59178945612?text=Hola,%20me%20interesa%20conocer%20más%20sobre%20InmobilSearch%20Tech" target="_blank" class="btn btn-outline-large">
+                            <i class="fab fa-whatsapp me-2"></i>
+                            Contactar por WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section (Quiénes Somos) -->
+    <section id="about" class="about-section py-5">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="section-badge mb-3" data-aos="fade-up">
+                        <i class="fas fa-building me-2"></i>
+                        Sobre Nosotros
+                    </div>
+                    <h2 class="section-title mb-4" data-aos="fade-up" data-aos-delay="100">
+                        Transformando el
+                        <span class="gradient-text">Futuro Inmobiliario</span>
+                    </h2>
+                    <p class="section-description" data-aos="fade-up" data-aos-delay="200">
+                        InmobilSearch Tech nació en 2025 con la visión de revolucionar el mercado de alquiler
+                        inmobiliario mediante la integración de tecnologías de vanguardia como Blockchain,
+                        Inteligencia Artificial y visualización 3D.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Company Story -->
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+                    <div class="about-content">
+                        <h3 class="about-subtitle mb-4">
+                            <i class="fas fa-history me-2"></i>
+                            Nuestra Historia
+                        </h3>
+                        <p class="about-text mb-3">
+                            Fundada por un equipo de estudiantes en tecnología de desarrollo de software con conocimiento en desarrollo de blockchain y apasionados por la innovación en la industria inmobiliaria, InmobilSearch Tech surge como respuesta a la necesidad de dar transparencia y seguridad en el proceso de alquiler de propiedades dando seguridad tanto para los arrendadores como los futuros arredentarios. 
+
+                        </p>
+                        <p class="about-text mb-4">
+                            Con sede central en Santa Cruz - Bolivia, Nos proponemos a ayudar a miles
+                            de propietarios e inquilinos a conectar de forma segura, rápida y sin intermediarios
+                            costosos.
+                        </p>
+
+                        <!-- Highlights -->
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <div class="highlight-icon">
+                                    <i class="fas fa-lightbulb"></i>
+                                </div>
+                                <div class="highlight-content">
+                                    <h5>Innovación Constante</h5>
+                                    <p>Implementamos las últimas tecnologías del mercado</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="highlight-content">
+                                    <h5>Equipo Experto</h5>
+                                    <p>Profesionales especializados en blockchain,PropTech e IA</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-icon">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+                                <div class="highlight-content">
+                                    <h5>Cliente Primero</h5>
+                                    <p>Tu satisfacción es nuestra prioridad número uno</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="about-visual">
+                        <div class="about-image-placeholder">
+                            <img src="assets/images/edificio.png" alt="Dashboard Cliente InmobilSearch">
+                        </div>
+                        <!-- Floating Info Cards -->
+                        <div class="about-info-card card-1">
+                            <div class="info-icon">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <div class="info-text">
+                                <h6>Innovación Tecnológica</h6>
+                                <p>Blockchain + IA</p>
+                            </div>
+                        </div>
+                        <div class="about-info-card card-2">
+                            <div class="info-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="info-text">
+                                <h6>Equipo Joven</h6>
+                                <p>Desarrolladores Apasionados</p>
+                            </div>
+                        </div>
+                        <div class="about-info-card card-3">
+                            <div class="info-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <div class="info-text">
+                                <h6>Startup Hecho en Bolivia</h6>
+                                <p>Desde Santa Cruz de la Sierra</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mission & Vision -->
+            <div class="row g-4 mb-5">
+                <div class="col-lg-6" data-aos="fade-up">
+                    <div class="mission-vision-card">
+                        <div class="mv-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3 class="mv-title">Nuestra Misión</h3>
+                        <p class="mv-text">
+                            Proveer la plataforma móvil de alquiler inmobiliario más segura y confiable del mercado. Nuestra misión es empoderar a usuarios y agentes eliminando la opacidad y los intermediarios, garantizando la transparencia, la inmutabilidad de los contratos y la eficiencia transaccional a través de la implementación de software de calidad superior respaldado por tecnología Blockchain.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="mission-vision-card">
+                        <div class="mv-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3 class="mv-title">Nuestra Visión</h3>
+                        <p class="mv-text">
+                            Ser el ecosistema digital líder a nivel global en la gestión de activos inmobiliarios descentralizados, redefiniendo la experiencia de alquiler. Aspiramos a ser sinónimo de innovación, trazabilidad y calidad en cada interacción, formalizando el futuro de las transacciones inmobiliarias libres de fraude.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Company Values -->
+            <div class="row">
+                <div class="col-12 text-center mb-4">
+                    <h3 class="section-subtitle" data-aos="fade-up">Nuestros Valores</h3>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <h4 class="value-title">Seguridad</h4>
+                        <p class="value-text">Protección total de datos y transacciones mediante blockchain</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h4 class="value-title">Innovación</h4>
+                        <p class="value-text">Adopción de tecnologías de vanguardia para mejorar la experiencia</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h4 class="value-title">Transparencia</h4>
+                        <p class="value-text">Operaciones claras y verificables en cada paso del proceso</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4 class="value-title">Excelencia</h4>
+                        <p class="value-text">Compromiso con la calidad en cada detalle de nuestro servicio</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-people-group"></i>
+                        </div>
+                        <h4 class="value-title">Colaboración</h4>
+                        <p class="value-text">Trabajamos juntos con clientes y socios para crear valor</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h4 class="value-title">Sostenibilidad</h4>
+                        <p class="value-text">Compromiso con el medio ambiente y prácticas responsables</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="howItWorks" class="how-it-works-section py-5">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="section-badge mb-3" data-aos="fade-up">
+                        <i class="fas fa-route me-2"></i>
+                        Proceso Simple
+                    </div>
+                    <h2 class="section-title mb-4" data-aos="fade-up" data-aos-delay="100">
+                        ¿Cómo Funciona
+                        <span class="gradient-text">InmobilSearch</span>?
+                    </h2>
+                    <p class="section-description" data-aos="fade-up" data-aos-delay="200">
+                        En solo 4 pasos simples puedes encontrar, explorar y alquilar tu propiedad ideal
+                        con total seguridad y transparencia.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Timeline Steps -->
+            <div class="timeline-wrapper">
+                <div class="timeline-line"></div>
+
+                <!-- Step 1 -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="timeline-number">
+                        <span>1</span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="step-card">
+                            <div class="step-icon-wrapper">
+                                <div class="step-icon search-icon">
+                                    <i class="fas fa-magnifying-glass-location"></i>
+                                </div>
+                            </div>
+                            <h3 class="step-title">Busca y Filtra</h3>
+                            <p class="step-description">
+                                Utiliza nuestro mapa interactivo para buscar propiedades en tu zona preferida.
+                                Aplica filtros avanzados por precio, tamaño, amenidades y más.
+                            </p>
+                            <ul class="step-features">
+                                <li><i class="fas fa-check-circle me-2"></i>Mapa interactivo en tiempo real</li>
+                                <li><i class="fas fa-check-circle me-2"></i>Filtros personalizados</li>
+                                <li><i class="fas fa-check-circle me-2"></i>Búsqueda por ubicación</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-number">
+                        <span>2</span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="step-card">
+                            <div class="step-icon-wrapper">
+                                <div class="step-icon vr-icon">
+                                    <i class="fas fa-vr-cardboard"></i>
+                                </div>
+                            </div>
+                            <h3 class="step-title">Explora en 3D</h3>
+                            <p class="step-description">
+                                Recorre virtualmente cada propiedad con nuestra tecnología de visualización 3D.
+                                Examina cada detalle sin salir de casa.
+                            </p>
+                            <ul class="step-features">
+                                <li><i class="fas fa-check-circle me-2"></i>Tours virtuales 360°</li>
+                                <li><i class="fas fa-check-circle me-2"></i>Calidad HD inmersiva</li>
+                                <li><i class="fas fa-check-circle me-2"></i>Compatible con VR</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="timeline-number">
+                        <span>3</span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="step-card">
+                            <div class="step-icon-wrapper">
+                                <div class="step-icon ai-icon">
+                                    <i class="fas fa-robot"></i>
+                                </div>
+                            </div>
+                            <h3 class="step-title">Consulta con IA</h3>
+                            <p class="step-description">
+                                Nuestro asistente de inteligencia artificial te ayuda a tomar la mejor decisión,
+                                analizando tendencias del mercado y respondiendo tus preguntas.
+                            </p>
+                            <ul class="step-features">
+                                <li><i class="fas fa-check-circle me-2"></i>Recomendaciones personalizadas</li>
+                                <li><i class="fas fa-check-circle me-2"></i>Análisis de mercado</li>
+                                <li><i class="fas fa-check-circle me-2"></i>Soporte 24/7</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="timeline-number">
+                        <span>4</span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="step-card">
+                            <div class="step-icon-wrapper">
+                                <div class="step-icon blockchain-icon">
+                                    <i class="fas fa-file-signature"></i>
+                                </div>
+                            </div>
+                            <h3 class="step-title">Firma y Paga</h3>
+                            <p class="step-description">
+                                Firma tu contrato inteligente en blockchain y realiza pagos seguros.
+                                Todo automatizado, transparente y sin intermediarios.
+                            </p>
+                            <ul class="step-features">
+                                <li><i class="fas fa-check-circle me-2"></i>Contratos inteligentes</li>
+                                <li><i class="fas fa-check-circle me-2"></i>Pagos descentralizados</li>
+                                <li><i class="fas fa-check-circle me-2"></i>100% seguro y verificable</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Demo -->
+            <div class="row mt-5 align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="video-demo-content">
+                        <h3 class="video-demo-title mb-4">
+                            <i class="fas fa-video me-2"></i>
+                            Ve InmobilSearch en Acción
+                        </h3>
+                        <p class="video-demo-description mb-4">
+                            Mira nuestra demo interactiva y descubre cómo funciona la plataforma de principio a fin.
+                            Explora cada característica y funcionalidad en tiempo real.
+                        </p>
+                        <ul class="video-features mb-4">
+                            <li><i class="fas fa-check-circle text-success me-2"></i>Recorrido completo de la plataforma</li>
+                            <li><i class="fas fa-check-circle text-success me-2"></i>Demostración de funcionalidades clave</li>
+                            <li><i class="fas fa-check-circle text-success me-2"></i>Casos de uso reales</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="video-demo-player">
+                        <video id="demoVideo" controls poster="./assets/images/dashboradcliente.jpg">
+                            <source src="./assets/videos/mapainteractivo-cliente.mp4" type="video/mp4">
+                            Tu navegador no soporta la reproducción de videos.
+                        </video>
+                        <div class="video-play-overlay" onclick="playVideo()">
+                            <div class="play-button-large">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Bar -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div class="stats-bar" data-aos="fade-up">
+                        <div class="stat-item">
+                            <i class="fas fa-clock stat-icon"></i>
+                            <h3 class="stat-number">5 min</h3>
+                            <p class="stat-label">Tiempo Promedio de Búsqueda</p>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-shield-check stat-icon"></i>
+                            <h3 class="stat-number">100%</h3>
+                            <p class="stat-label">Transacciones Seguras</p>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-file-contract stat-icon"></i>
+                            <h3 class="stat-number">100+</h3>
+                            <p class="stat-label">Contratos Completados</p>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-star stat-icon"></i>
+                            <h3 class="stat-number">4.9/5</h3>
+                            <p class="stat-label">Calificación de Usuarios</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section id="technology" class="technology-section py-5">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="section-badge mb-3" data-aos="fade-up">
+                        <i class="fas fa-microchip me-2"></i>
+                        Tecnología de Vanguardia
+                    </div>
+                    <h2 class="section-title mb-4" data-aos="fade-up" data-aos-delay="100">
+                        Construido con las Mejores
+                        <span class="gradient-text">Tecnologías</span>
+                    </h2>
+                    <p class="section-description" data-aos="fade-up" data-aos-delay="200">
+                        Utilizamos un stack tecnológico de última generación para garantizar seguridad,
+                        velocidad y la mejor experiencia de usuario posible.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Technology Cards -->
+            <div class="row g-4 mb-5">
+                <!-- Tech 1: Blockchain -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tech-card">
+                        <div class="tech-icon blockchain-tech">
+                            <i class="fas fa-link"></i>
+                        </div>
+                        <h3 class="tech-title">Blockchain</h3>
+                        <p class="tech-description">
+                            Contratos inteligentes en Ethereum para transacciones seguras, inmutables y
+                            transparentes. Sin intermediarios, 100% descentralizado.
+                        </p>
+                        <div class="tech-badges">
+                            <span class="tech-badge">Ethereum</span>
+                            <span class="tech-badge">Ganache</span>
+                            <span class="tech-badge">Web3</span>
+                        </div>
+                        <div class="tech-progress">
+                            <div class="progress-bar" style="width: 95%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tech 2: AI -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tech-card featured-tech">
+                        <div class="tech-badge-label">
+                            <i class="fas fa-star me-1"></i> Destacado
+                        </div>
+                        <div class="tech-icon ai-tech">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3 class="tech-title">Inteligencia Artificial</h3>
+                        <p class="tech-description">
+                            Asistente IA con N8N y Machine Learning para recomendaciones personalizadas,
+                            análisis predictivo y soporte inteligente 24/7.
+                        </p>
+                        <div class="tech-badges">
+                            <span class="tech-badge">N8N</span>
+                            <span class="tech-badge">APIFAST</span>
+                        </div>
+                        <div class="tech-progress">
+                            <div class="progress-bar" style="width: 92%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tech 3: 3D Visualization -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tech-card">
+                        <div class="tech-icon vr-tech">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                        <h3 class="tech-title">Visualización 3D</h3>
+                        <p class="tech-description">
+                            Tecnología Three.js y WebGL para tours virtuales inmersivos con calidad HD.
+                            Compatible con realidad virtual y aumentada.
+                        </p>
+                        <div class="tech-badges">
+                            <span class="tech-badge">Pannellum</span>
+                            <span class="tech-badge">WebGL</span>
+                            <span class="tech-badge">HTML Canvas</span>
+                            <span class="tech-badge">Flutter_inappwebview</span>
+                        </div>
+                        <div class="tech-progress">
+                            <div class="progress-bar" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tech 4: Interactive Maps -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tech-card">
+                        <div class="tech-icon maps-tech">
+                            <i class="fas fa-map-marked-alt"></i>
+                        </div>
+                        <h3 class="tech-title">Mapas Interactivos</h3>
+                        <p class="tech-description">
+                            Mapbox y Leaflet para geolocalización en tiempo real, búsqueda por zona
+                            y visualización de propiedades en el mapa.
+                        </p>
+                        <div class="tech-badges">
+                            <span class="tech-badge">Gloogle Maps</span>
+                            <span class="tech-badge">Gelocator</span>
+                            <span class="tech-badge">Geocóoding</span>
+                        </div>
+                        <div class="tech-progress">
+                            <div class="progress-bar" style="width: 88%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tech 5: Backend -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tech-card">
+                        <div class="tech-icon backend-tech">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h3 class="tech-title">Backend Robusto</h3>
+                        <p class="tech-description">
+                            PHP con framework Laravel para mejor arquitectura.
+                            PostgreSQL para almacenameinto de datos.
+                        </p>
+                        <div class="tech-badges">
+                            <span class="tech-badge">PHP-Laravel</span>
+                            <span class="tech-badge">PostgreSQL</span>
+                        </div>
+                        <div class="tech-progress">
+                            <div class="progress-bar" style="width: 93%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tech 6: Security -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tech-card">
+                        <div class="tech-icon security-tech">
+                            <i class="fas fa-shield-halved"></i>
+                        </div>
+                        <h3 class="tech-title">DevOps-Contenedores</h3>
+                        <p class="tech-description">
+                            Orquestación de contenedores.
+                        </p>
+                        <div class="tech-badges">
+                            <span class="tech-badge">Docker</span>
+                            <span class="tech-badge">Docker Compose</span>
+                        </div>
+                        <div class="tech-progress">
+                            <div class="progress-bar" style="width: 96%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tech Stack Logos -->
+            <div class="row">
+                <div class="col-12 text-center mb-4">
+                    <h3 class="section-subtitle" data-aos="fade-up">Nuestro Stack Tecnológico</h3>
+                </div>
+            </div>
+            <div class="tech-stack-grid" data-aos="fade-up">
+                <a href="https://ethereum.org/" target="_blank" class="tech-logo tech-logo-link">
+                    <i class="fab fa-ethereum"></i>
+                    <span class="tech-name">Ethereum</span>
+                </a>
+                <a href="https://laravel.com/" target="_blank" class="tech-logo tech-logo-link">
+                    <i class="fab fa-php"></i>
+                    <span class="tech-name">PHP Laravel</span>
+                </a>
+                <a href="https://www.docker.com/" target="_blank" class="tech-logo tech-logo-link">
+                    <i class="fab fa-docker"></i>
+                    <span class="tech-name">Docker</span>
+                </a>
+                <a href="https://www.postgresql.org/" target="_blank" class="tech-logo tech-logo-link">
+                    <i class="fas fa-database"></i>
+                    <span class="tech-name">PostgreSQL</span>
+                </a>
+                <a href="https://developers.g
+                oogle.com/maps" target="_blank" class="tech-logo tech-logo-link">
+                    <i class="fab fa-google"></i>
+                    <span class="tech-name">Google Maps</span>
+                </a>
+                <a href="https://pannellum.org/" target="_blank" class="tech-logo tech-logo-link">
+                    <i class="fas fa-cube"></i>
+                    <span class="tech-name">Pannellum</span>
+                </a>
+                <a href="https://jaimee-impracticable-carolee.ngrok-free.dev/" target="_blank" class="tech-logo tech-logo-link">
+                    <i class="fas fa-brain"></i>
+                    <span class="tech-name">N8N</span>
+                </a>
+                <a href="https://github.com/Angela95J/InmobileSearch.git" target="_blank" class="tech-logo tech-logo-link">
+                    <i class="fab fa-github"></i>
+                    <span class="tech-name">GitHub</span>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Final Stats Section -->
+    <section class="final-stats">
+        <div class="container">
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-3 col-md-6 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="final-stat-card">
+                        <div class="final-stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div>
+                            <h3 class="final-stat-number" data-target="150">0</h3>
+                            <span class="final-stat-suffix">+</span>
+                        </div>
+                        <p class="final-stat-label">Usuarios Activos</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="final-stat-card">
+                        <div class="final-stat-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div>
+                            <h3 class="final-stat-number" data-target="120">0</h3>
+                            <span class="final-stat-suffix">+</span>
+                        </div>
+                        <p class="final-stat-label">Propiedades Listadas</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="final-stat-card">
+                        <div class="final-stat-icon">
+                            <i class="fas fa-file-contract"></i>
+                        </div>
+                        <div>
+                            <h3 class="final-stat-number" data-target="180">0</h3>
+                            <span class="final-stat-suffix">+</span>
+                        </div>
+                        <p class="final-stat-label">Contratos Firmados</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="final-stat-card">
+                        <div class="final-stat-icon">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <div>
+                            <h3 class="final-stat-number" data-target="200">0</h3>
+                            <span class="final-stat-suffix">M+</span>
+                        </div>
+                        <p class="final-stat-label">En Transacciones</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center" data-aos="fade-up">
+                    <span class="section-tag">Contáctanos</span>
+                    <h2 class="section-title">¿Tienes Preguntas?</h2>
+                    <p class="section-description">
+                        Estamos aquí para ayudarte. Envíanos un mensaje y nos pondremos en contacto contigo.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Contact Info Cards -->
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h4>Email</h4>
+                        <p>Contactanos@inmobilesearchtech.com</p>
+                        <a href="mailto:angelajanlidcarrascoflores@gmail.com" class="contact-link">Enviar Email</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h4>WhatsApp</h4>
+                        <p>+34 123 456 789</p>
+                        <a href="https://wa.me/59160868261" target="_blank" class="contact-link">Chatear Ahora</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h4>Ubicación</h4>
+                        <p>Santa Cruz de la Sierra, Bolivia</p>
+                        <a href="https://www.google.com/maps/place/Av.+El+Trompillo,+Santa+Cruz+de+la+Sierra/@-17.80022,-63.1863814,17z/data=!3m1!4b1!4m6!3m5!1s0x93f1e815e761c289:0xaa2b85baed30c083!8m2!3d-17.8002251!4d-63.1838065!16s%2Fg%2F1xgzcwdw?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D" class="contact-link">Ver en Mapa</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="row mt-5">
+                <div class="col-lg-8 mx-auto" data-aos="fade-up" data-aos-delay="400">
+                    <div class="contact-form-container">
+                        <form class="contact-form" id="contactForm">
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="name" class="form-label">Nombre Completo</label>
+                                        <input type="text" class="form-control" id="name" placeholder="Tu nombre" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="email" class="form-label">Email</label>
+                                        <input type="email" class="form-control" id="email" placeholder="tu@email.com" required>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-group">
+                                        <label for="subject" class="form-label">Asunto</label>
+                                        <input type="text" class="form-control" id="subject" placeholder="¿En qué podemos ayudarte?" required>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-group">
+                                        <label for="message" class="form-label">Mensaje</label>
+                                        <textarea class="form-control" id="message" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                                    </div>
+                                </div>
+                                <div class="col-12 text-center">
+                                    <button type="submit" class="btn-contact-submit">
+                                        <i class="fas fa-paper-plane me-2"></i>
+                                        Enviar Mensaje
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row g-5 mb-5">
+                <!-- Column 1: Company Info - Más ancho -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-column">
+                        <div class="footer-logo mb-4">
+                            <i class="fas fa-building-circle-check"></i>
+                            <span class="brand-name">InmobilSearch</span>
+                            <span class="brand-tech">Tech</span>
+                        </div>
+                        <p class="footer-description">
+                            Revolucionando el mercado inmobiliario con Blockchain, IA y tecnología 3D.
+                            Tu próximo hogar, a un click de distancia.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://github.com/Angela95J/InmobileSearch.git" class="social-link" aria-label="GitHub" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 2: Product -->
+                <div class="col-lg-2 col-md-6 col-6">
+                    <div class="footer-column">
+                        <h4 class="footer-title">Producto</h4>
+                        <ul class="footer-links">
+                            <li><a href="#features">Características</a></li>
+                            <li><a href="#howItWorks">Cómo Funciona</a></li>
+                            <li><a href="#technology">Tecnología</a></li>
+                            <li><a href="./pages/precios.html">Precios</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Column 3: Company -->
+                <div class="col-lg-2 col-md-6 col-6">
+                    <div class="footer-column">
+                        <h4 class="footer-title">Compañía</h4>
+                        <ul class="footer-links">
+                            <li><a href="#about">Sobre Nosotros</a></li>
+                            <li><a href="#team">Equipo</a></li>
+                            <li><a href="#blog">Blog</a></li>
+                            <li><a href="#contact">Contacto</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Column 4: Newsletter - Más ancho -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-column">
+                        <h4 class="footer-title">Mantente Informado</h4>
+                        <p class="footer-newsletter-text">
+                            Suscríbete para recibir las últimas noticias y actualizaciones sobre innovación inmobiliaria.
+                        </p>
+                        <form class="newsletter-form">
+                            <div class="newsletter-input-group">
+                                <input type="email" class="newsletter-input" placeholder="tu@email.com" required>
+                                <button type="submit" class="newsletter-btn">
+                                    <i class="fas fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </form>
+                        <p class="newsletter-note">
+                            <i class="fas fa-lock"></i>
+                            Respetamos tu privacidad
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="row align-items-center">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        <p class="footer-copyright">
+                            © 2025 <strong>InmobilSearch Tech</strong>. Todos los derechos reservados.
+                        </p>
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <ul class="footer-legal-links">
+                            <li><a href="#">Privacidad</a></li>
+                            <li><a href="#">Términos</a></li>
+                            <li><a href="#">Cookies</a></li>
+                            <li><a href="#">Legal</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-to-top-btn">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Video Player Script -->
+    <script>
+        function playVideo() {
+            const video = document.getElementById('demoVideo');
+            const overlay = document.querySelector('.video-play-overlay');
+
+            if (video && overlay) {
+                video.play();
+                overlay.classList.add('hidden');
+            }
+        }
+
+        // Mostrar overlay cuando el video se pausa
+        document.addEventListener('DOMContentLoaded', function() {
+            const video = document.getElementById('demoVideo');
+            const overlay = document.querySelector('.video-play-overlay');
+
+            if (video && overlay) {
+                video.addEventListener('pause', function() {
+                    if (video.currentTime < video.duration) {
+                        overlay.classList.remove('hidden');
+                    }
+                });
+
+                video.addEventListener('ended', function() {
+                    overlay.classList.remove('hidden');
+                });
+            }
+        });
+    </script>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>

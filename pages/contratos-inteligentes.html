@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contratos Inteligentes - InmobilSearch Tech</title>
+
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+        .feature-page-header {
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(255, 255, 255, 1) 100%);
+            padding: 100px 0 60px;
+            text-align: center;
+        }
+
+        .feature-page-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 1.75rem;
+            color: white;
+            box-shadow: 0 10px 40px rgba(16, 185, 129, 0.3);
+        }
+
+        .feature-page-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: #111827;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-page-subtitle {
+            font-size: 1rem;
+            color: #6b7280;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .content-section {
+            padding: 50px 0;
+        }
+
+        .benefit-card {
+            background: white;
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            border-radius: 15px;
+            padding: 2rem;
+            height: 100%;
+            transition: all 0.3s ease;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(16, 185, 129, 0.2);
+            border-color: #10b981;
+        }
+
+        .benefit-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.75rem;
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .screenshot-container {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            margin: 2rem 0;
+            position: relative;
+        }
+
+        .screenshot-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .video-container {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            background: #000;
+            max-width: 250px;
+            margin: 0 auto;
+        }
+
+        .video-container video {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .content-text {
+            padding-right: 2rem;
+        }
+
+        .gallery-section {
+            background: #f9fafb;
+            padding: 30px 0;
+            margin-top: 30px;
+        }
+
+        .gallery-grid {
+            display: flex;
+            gap: 12px;
+            margin-top: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            width: 200px;
+            height: 200px;
+            background: white;
+            cursor: pointer;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(16, 185, 129, 0.2);
+            z-index: 1;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .gallery-section h2 {
+            font-size: 1.5rem;
+        }
+
+        .gallery-section p {
+            font-size: 0.9rem;
+        }
+
+        /* Lightbox Modal */
+        .lightbox {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .lightbox.active {
+            display: flex;
+        }
+
+        .lightbox-content {
+            max-width: 80%;
+            max-height: 80vh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .lightbox-content img {
+            max-width: 100%;
+            max-height: 80vh;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            border-radius: 10px;
+        }
+
+        .lightbox-close {
+            position: fixed;
+            top: 20px;
+            right: 30px;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 10001;
+        }
+
+        .lightbox-close:hover {
+            color: #10b981;
+        }
+
+        @media (max-width: 768px) {
+            .content-text {
+                padding-right: 0;
+                margin-bottom: 2rem;
+            }
+            .video-container {
+                min-height: 250px;
+            }
+        }
+
+        .cta-box {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            border-radius: 20px;
+            padding: 3rem;
+            text-align: center;
+            color: white;
+            margin: 60px 0;
+        }
+
+        .cta-box h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .cta-box .btn {
+            background: white;
+            color: #10b981;
+            padding: 1rem 2.5rem;
+            border-radius: 10px;
+            font-weight: 600;
+            border: none;
+            transition: all 0.3s ease;
+        }
+
+        .cta-box .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top scrolled">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="fas fa-building-circle-check me-2"></i>
+                <span class="brand-name">InmobilSearch</span>
+                <span class="brand-tech">Tech</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#features">Volver a Características</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="feature-page-header">
+        <div class="container">
+            <div class="feature-page-icon">
+                <i class="fas fa-file-contract"></i>
+            </div>
+            <h1 class="feature-page-title">Contratos Inteligentes</h1>
+            <p class="feature-page-subtitle">
+                Revoluciona tus transacciones inmobiliarias con contratos seguros, transparentes e inmutables
+                en tecnología Blockchain
+            </p>
+        </div>
+    </section>
+
+    <!-- Contenido Principal -->
+    <section class="content-section">
+        <div class="container">
+            <!-- Texto y Video lado a lado -->
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6">
+                    <div class="content-text">
+                        <h2 class="mb-4">¿Qué son los Contratos Inteligentes?</h2>
+                        <p class="lead mb-4">
+                            Los contratos inteligentes son programas autoejecutables almacenados en blockchain que se
+                            ejecutan automáticamente cuando se cumplen condiciones predeterminadas.
+                        </p>
+                        <p>
+                            En InmobilSearch, utilizamos esta tecnología para hacer tus procesos de alquiler más seguros,
+                            rápidos y transparentes. Cada transacción queda registrada de forma inmutable, garantizando
+                            la seguridad y confianza entre todas las partes.
+                        </p>
+                        <ul class="mt-3">
+                            <li><i class="fas fa-check text-success me-2"></i>Ejecución automática de condiciones</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Sin intermediarios costosos</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Registro inmutable en blockchain</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Transparencia total</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="video-container">
+                        <video autoplay muted loop playsinline>
+                            <source src="../assets/videos/contratos_inteligentes.mp4" type="video/mp4">
+                            <img src="../assets/images/contratosinteligentes.jpg" alt="Contratos Inteligentes InmobilSearch">
+                        </video>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Beneficios -->
+            <div class="row mb-5">
+                <div class="col-12 text-center mb-5">
+                    <h2>Beneficios Clave</h2>
+                    <p class="text-muted">Descubre por qué los contratos inteligentes transforman el alquiler inmobiliario</p>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-shield-halved"></i>
+                        </div>
+                        <h4>Seguridad Total</h4>
+                        <p>
+                            La tecnología blockchain garantiza que los contratos sean inmutables y no puedan
+                            ser alterados una vez firmados.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h4>Automatización</h4>
+                        <p>
+                            Los pagos y renovaciones se ejecutan automáticamente según las condiciones acordadas,
+                            sin necesidad de intermediarios.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h4>Transparencia</h4>
+                        <p>
+                            Todas las partes pueden verificar los términos del contrato en cualquier momento,
+                            garantizando total claridad.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-money-bill-wave"></i>
+                        </div>
+                        <h4>Reducción de Costos</h4>
+                        <p>
+                            Elimina intermediarios costosos como notarios y gestores, reduciendo significativamente
+                            los gastos de gestión.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h4>Rapidez</h4>
+                        <p>
+                            Los contratos se firman y ejecutan en minutos, no en días. Acelera todo el proceso
+                            de alquiler.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h4>Notificación de pagos ó aceptación de contratos</h4>
+                        <p>
+                            Notificación de acuerdo a acciones del cliente o propietario en la elaboración del contrato..
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cómo Funciona -->
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="mb-4">¿Cómo Funciona?</h2>
+
+                    <div class="mb-4">
+                        <h5><i class="fas fa-check-circle text-success me-2"></i>Paso 1: Notificación de Aceptación de Procesos de Contrato</h5>
+                        <p>
+                            Propietario e inquilino definen los términos: monto del alquiler, duración,
+                            condiciones especiales, depósito de garantía, etc. Esto informado mediante notificación.
+                        </p>
+                    </div>
+
+                    <div class="mb-4">
+                        <h5><i class="fas fa-check-circle text-success me-2"></i>Paso 2: Notificación</h5>
+                        <p>
+                            Ambas partes firman el contrato digitalmente usando sus wallets blockchain.
+                            La firma es verificable y segura y se notificará a ambas partes del proceso.
+                        </p>
+                    </div>
+
+                    <div class="mb-4">
+                        <h5><i class="fas fa-check-circle text-success me-2"></i>Paso 3: Despliegue en Blockchain</h5>
+                        <p>
+                            El contrato se registra en la blockchain de Ethereum, haciéndolo inmutable
+                            y públicamente verificable.
+                        </p>
+                    </div>
+
+                    <div class="mb-4">
+                        <h5><i class="fas fa-check-circle text-success me-2"></i>Paso 4: Ejecución Automática</h5>
+                        <p>
+                            Los pagos mensuales se realizan automáticamente, las renovaciones se gestionan
+                            solas y las condiciones se cumplen sin intervención manual.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería de Imágenes -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h2 class="mb-3">Galería de Contratos Inteligentes</h2>
+                    <p class="text-muted mb-4">Visualiza cómo funciona nuestra tecnología blockchain</p>
+                </div>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openLightbox('../assets/images/contratosinteligentes.jpg')">
+                    <img src="../assets/images/contratosinteligentes.jpg" alt="Contrato Inteligente 1">
+                </div>
+                <div class="gallery-item" onclick="openLightbox('../assets/images/loscontratos.jpg')">
+                    <img src="../assets/images/loscontratos.jpg" alt="Contrato Inteligente 2">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <div class="lightbox-content" onclick="event.stopPropagation()">
+            <img id="lightbox-img" src="" alt="Imagen ampliada">
+        </div>
+    </div>
+
+    <!-- CTA -->
+    <section class="content-section">
+        <div class="container">
+            <div class="cta-box">
+                <h2>¿Listo para Empezar?</h2>
+                <p class="mb-4">Únete a miles de usuarios que ya confían en los contratos inteligentes de InmobilSearch</p>
+                <a href="./precios.html" class="btn btn-lg">
+                    <i class="fas fa-rocket me-2"></i>
+                    Comenzar Ahora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Lightbox JS -->
+    <script>
+        function openLightbox(imgSrc) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            lightboxImg.src = imgSrc;
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Cerrar con tecla ESC
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeLightbox();
+            }
+        });
+    </script>
+</body>
+</html>
